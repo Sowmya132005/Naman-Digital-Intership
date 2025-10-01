@@ -1,0 +1,11 @@
+
+         _.-=-._ 
+       o~`  '  `~o
+       \    OWASP  /
+        `..____..-' 
+   Vulnerablity Scanner
+
+
+Target: http://localhost:5500
+Results:
+  No vulnerabilities found.
